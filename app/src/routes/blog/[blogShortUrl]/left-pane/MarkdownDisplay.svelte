@@ -54,7 +54,14 @@
     <div class="flex flex-col items-center justify-center w-full mb-10">
         <img src="{icon}" alt="" width="200" class="my-5 rounded-lg transition-all duration-1000 ease-in-out" >
         {#if metadata.iconCredit}
-            <p class="text-xs text-black dark:text-white">Illustration by <a href="{metadata.iconCreditUrl}" target="_blank" class="underline">{metadata.iconCredit}</a></p>
+            <p class="text-xs text-black dark:text-white">
+                {#if metadata.iconCreditProfileUrl}
+                    <a href={metadata.iconCreditUrl} target="_blank" class="underline">Illustration</a> by
+                    <a href={metadata.iconCreditProfileUrl} target="_blank" class="underline">{metadata.iconCredit}</a>
+                {:else}
+                    Illustration by <a href={metadata.iconCreditUrl} target="_blank" class="underline">{metadata.iconCredit}</a>
+                {/if}
+            </p>
         {/if}
     </div>
 

@@ -148,6 +148,7 @@ export async function load({ params }) {
                 url: metadata.url,
                 iconCredit: metadata.iconCredit,
                 iconCreditUrl: metadata.iconCreditUrl,
+                iconCreditProfileUrl: metadata.iconCreditProfileUrl,
                 hidden: metadata.hidden
             }
         };
